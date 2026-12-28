@@ -1,0 +1,24 @@
+✔ actual pixel classifier locates all targets in rearranged canvas (141.115365ms)
+✔ finite grammar rejects unsupported actions (1.349827ms)
+✔ three verified counter actions commit once each (619.710814ms)
+✔ new visual layout is used after move (213.263549ms)
+✔ hidden red is rejected (268.41776ms)
+✔ invalid phrase has no side effect (215.1325ms)
+✔ revision change cancels old inference (750.353545ms)
+✔ new intent supersedes older generation (663.762577ms)
+✔ stop cancels in flight and disallows new instructions (419.703363ms)
+✔ slow inference overwrites frames, not a frame queue (490.008959ms)
+✔ forged location rejected at commit (9.813675ms)
+✔ final gate rejects moved UI even without observation tick (36.108335ms)
+✔ expired response rejected (342.075713ms)
+✔ interruption invalidates without dispatching partial speech (443.138968ms)
+✔ timeout cancels worker and does not retry (431.636458ms)
+✔ duplicate worker reply cannot trigger another action (226.993528ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6688.142309

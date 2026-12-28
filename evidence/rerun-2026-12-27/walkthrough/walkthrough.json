@@ -1,0 +1,167 @@
+{
+  "runtime": "Node.js / @napi-rs/canvas / worker_threads",
+  "recording": "Actual fixture snapshots and event records from this execution; no browser or OS capture",
+  "snapshots": [
+    {
+      "image": "01.png",
+      "title": "01 / Start session",
+      "detail": "Actual 480 × 180 canvas pixels; green, blue and red are local fixture targets.",
+      "command": null,
+      "event": null,
+      "counts": {
+        "red": 0,
+        "green": 0,
+        "blue": 0
+      },
+      "revision": 1,
+      "metrics": {
+        "observed": 5,
+        "overwritten": 4,
+        "inferences": 0,
+        "committed": 0,
+        "rejected": 0,
+        "cancelled": 0
+      }
+    },
+    {
+      "image": "02.png",
+      "title": "02 / Verify a typed action",
+      "detail": "A worker classified the target from the canvas; the gate checked it and incremented exactly one test counter.",
+      "command": "click green",
+      "event": {
+        "generation": 1,
+        "target": "green",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 12.184006999999951,
+        "modelMs": 9.645316999999977
+      },
+      "counts": {
+        "red": 0,
+        "green": 1,
+        "blue": 0
+      },
+      "revision": 1,
+      "metrics": {
+        "observed": 6,
+        "overwritten": 4,
+        "inferences": 1,
+        "committed": 1,
+        "rejected": 0,
+        "cancelled": 0
+      }
+    },
+    {
+      "image": "03.png",
+      "title": "03 / Move the controls",
+      "detail": "The layout changed, then a new instruction found the blue target at its new pixel location.",
+      "command": "press blue",
+      "event": {
+        "generation": 2,
+        "target": "blue",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 3.9324440000000322,
+        "modelMs": 1.6652329999999438
+      },
+      "counts": {
+        "red": 0,
+        "green": 1,
+        "blue": 1
+      },
+      "revision": 2,
+      "metrics": {
+        "observed": 8,
+        "overwritten": 5,
+        "inferences": 2,
+        "committed": 2,
+        "rejected": 0,
+        "cancelled": 0
+      }
+    },
+    {
+      "image": "04.png",
+      "title": "04 / Target absent",
+      "detail": "A missing fixture target produces a rejection; the red counter remains zero.",
+      "command": "click red",
+      "event": {
+        "generation": 3,
+        "target": "red",
+        "revision": 3,
+        "status": "no_valid_target",
+        "latencyMs": 8.248277000000144,
+        "modelMs": null
+      },
+      "counts": {
+        "red": 0,
+        "green": 1,
+        "blue": 1
+      },
+      "revision": 3,
+      "metrics": {
+        "observed": 10,
+        "overwritten": 6,
+        "inferences": 3,
+        "committed": 2,
+        "rejected": 1,
+        "cancelled": 0
+      }
+    },
+    {
+      "image": "05.png",
+      "title": "05 / Cancel a stale action",
+      "detail": "A deliberately injected 500 ms delay makes the race visible. Moving the fixture invalidates the older job.",
+      "command": "click red",
+      "event": {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "stale_ui",
+        "latencyMs": 82.76301399999988,
+        "modelMs": null
+      },
+      "counts": {
+        "red": 0,
+        "green": 0,
+        "blue": 0
+      },
+      "revision": 2,
+      "metrics": {
+        "observed": 24,
+        "overwritten": 22,
+        "inferences": 1,
+        "committed": 0,
+        "rejected": 0,
+        "cancelled": 1
+      }
+    },
+    {
+      "image": "06.png",
+      "title": "06 / Stop before commit",
+      "detail": "A stopped session cannot commit its in-flight intent. All test counters are unchanged.",
+      "command": "click green",
+      "event": {
+        "generation": 2,
+        "target": "green",
+        "revision": 2,
+        "status": "stopped",
+        "latencyMs": 60.10488899999996,
+        "modelMs": null
+      },
+      "counts": {
+        "red": 0,
+        "green": 0,
+        "blue": 0
+      },
+      "revision": 2,
+      "metrics": {
+        "observed": 26,
+        "overwritten": 23,
+        "inferences": 2,
+        "committed": 0,
+        "rejected": 0,
+        "cancelled": 2
+      }
+    }
+  ]
+}

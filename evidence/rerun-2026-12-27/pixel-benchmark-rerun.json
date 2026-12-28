@@ -1,0 +1,1179 @@
+{
+  "environment": {
+    "platform": "linux",
+    "arch": "x64",
+    "release": "6.18.64",
+    "node": "v24.24.0",
+    "canvas": "0.1.100",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "logical_cpus": 9
+  },
+  "fixture": "Real 480x180 RGBA canvas pixels rendered by @napi-rs/canvas in Node; same shared scene, runtime and worker classifier code as browser demo. In-app counter only.",
+  "semantics": "Final typed instruction accepted to verified commit event; includes worker messaging, gate and verification; excludes speech, native screen/OS, network, and worker initialization.",
+  "capture_period_ms": 33,
+  "artificial_model_delay_ms": 0,
+  "warmup": "3 excluded trials per mode. Worker ready before each command; classifier is fresh per trial. Alternating mode order; identical layout and target.",
+  "cold": {
+    "trials": 30,
+    "verified_commits": 30,
+    "failed": 0,
+    "p50_ms": 38.595,
+    "p95_ms": 42.504,
+    "p50_classifier_ms": 3.244,
+    "p95_classifier_ms": 6.358,
+    "frames_observed": 30,
+    "frames_overwritten": 0
+  },
+  "warm": {
+    "trials": 30,
+    "verified_commits": 30,
+    "failed": 0,
+    "p50_ms": 5.342,
+    "p95_ms": 10.393,
+    "p50_classifier_ms": 3.838,
+    "p95_classifier_ms": 7.126,
+    "frames_observed": 154,
+    "frames_overwritten": 116
+  },
+  "stress_500ms": {
+    "trials": 6,
+    "verified_commits": 6,
+    "failed": 0,
+    "p50_ms": 505.832,
+    "p95_ms": 511.257,
+    "p50_classifier_ms": 3.862,
+    "p95_classifier_ms": 9.912,
+    "frames_observed": 119,
+    "frames_overwritten": 107
+  },
+  "raw": {
+    "cold": [
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 38.3357410000001,
+        "modelMs": 3.878071000000091,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 38.337053000000196,
+        "modelMs": 2.6797999999998865,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 40.63654200000019,
+        "modelMs": 3.6788590000001022,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 42.50443200000018,
+        "modelMs": 5.519006999999874,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 38.88715600000023,
+        "modelMs": 3.311934999999721,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 46.780753000000004,
+        "modelMs": 9.650055000000066,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 42.28801000000021,
+        "modelMs": 2.7019020000002456,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 40.60063799999989,
+        "modelMs": 4.464379999999437,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 40.96058600000015,
+        "modelMs": 6.357920000000377,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 39.12904600000002,
+        "modelMs": 3.764441000000261,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 38.89052000000083,
+        "modelMs": 4.236801999999443,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 42.05769099999998,
+        "modelMs": 6.239214999999604,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 37.14589599999999,
+        "modelMs": 2.7356110000000626,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 37.58773400000064,
+        "modelMs": 2.9775399999998626,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 40.106292000000394,
+        "modelMs": 5.4726590000000215,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 39.07375899999988,
+        "modelMs": 3.0505450000000565,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 37.33525599999939,
+        "modelMs": 3.2313219999996363,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 37.37075199999981,
+        "modelMs": 3.256695000000036,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 37.792858999999225,
+        "modelMs": 2.7523080000000846,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 38.81399400000009,
+        "modelMs": 3.1939599999996062,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 38.37671799999953,
+        "modelMs": 3.139760000000024,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 37.92023999999947,
+        "modelMs": 3.763353999998799,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 38.04973799999971,
+        "modelMs": 3.0922609999997803,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 37.995113999999376,
+        "modelMs": 2.8407420000003185,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 37.708317000000534,
+        "modelMs": 3.176225000001068,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 36.802630000000136,
+        "modelMs": 2.477836000000025,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 37.62103600000046,
+        "modelMs": 2.7668910000011238,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 38.16598999999951,
+        "modelMs": 3.863080999999511,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 39.3857050000006,
+        "modelMs": 2.7723370000003342,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 39.39900400000079,
+        "modelMs": 4.583409000000756,
+        "verified": true,
+        "metrics": {
+          "observed": 1,
+          "overwritten": 0,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      }
+    ],
+    "warm": [
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 9.108001000000058,
+        "modelMs": 7.125901000000113,
+        "verified": true,
+        "metrics": {
+          "observed": 6,
+          "overwritten": 5,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 3.556022000000212,
+        "modelMs": 2.7627549999997427,
+        "verified": true,
+        "metrics": {
+          "observed": 4,
+          "overwritten": 3,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 4.880693000000065,
+        "modelMs": 3.723283000000265,
+        "verified": true,
+        "metrics": {
+          "observed": 4,
+          "overwritten": 3,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 4.05204700000013,
+        "modelMs": 3.250167000000147,
+        "verified": true,
+        "metrics": {
+          "observed": 4,
+          "overwritten": 2,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 7.7607509999998,
+        "modelMs": 6.739089999999578,
+        "verified": true,
+        "metrics": {
+          "observed": 6,
+          "overwritten": 5,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 5.201391000000058,
+        "modelMs": 2.7044960000002902,
+        "verified": true,
+        "metrics": {
+          "observed": 4,
+          "overwritten": 3,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 5.844548999999915,
+        "modelMs": 4.909556000000066,
+        "verified": true,
+        "metrics": {
+          "observed": 7,
+          "overwritten": 6,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 9.647657999999865,
+        "modelMs": 8.73458699999992,
+        "verified": true,
+        "metrics": {
+          "observed": 7,
+          "overwritten": 6,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 8.098853000000418,
+        "modelMs": 4.858640999999807,
+        "verified": true,
+        "metrics": {
+          "observed": 4,
+          "overwritten": 3,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 4.450176000000283,
+        "modelMs": 3.1787389999999505,
+        "verified": true,
+        "metrics": {
+          "observed": 6,
+          "overwritten": 5,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 6.668822999999975,
+        "modelMs": 5.966207999999824,
+        "verified": true,
+        "metrics": {
+          "observed": 5,
+          "overwritten": 4,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 7.343651999999565,
+        "modelMs": 4.656691000000137,
+        "verified": true,
+        "metrics": {
+          "observed": 6,
+          "overwritten": 4,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 4.757926999999654,
+        "modelMs": 4.08325799999966,
+        "verified": true,
+        "metrics": {
+          "observed": 5,
+          "overwritten": 4,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 3.885255000000143,
+        "modelMs": 2.9441200000001118,
+        "verified": true,
+        "metrics": {
+          "observed": 5,
+          "overwritten": 4,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 8.125962000000072,
+        "modelMs": 4.866893999999775,
+        "verified": true,
+        "metrics": {
+          "observed": 7,
+          "overwritten": 5,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 10.393363000000136,
+        "modelMs": 3.8158370000001014,
+        "verified": true,
+        "metrics": {
+          "observed": 6,
+          "overwritten": 5,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 5.509524999999485,
+        "modelMs": 4.06119100000069,
+        "verified": true,
+        "metrics": {
+          "observed": 3,
+          "overwritten": 2,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 3.317776999999296,
+        "modelMs": 2.5624040000002424,
+        "verified": true,
+        "metrics": {
+          "observed": 6,
+          "overwritten": 5,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 3.9353500000006534,
+        "modelMs": 3.1877919999997175,
+        "verified": true,
+        "metrics": {
+          "observed": 4,
+          "overwritten": 2,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 3.216949000000568,
+        "modelMs": 2.6229279999997743,
+        "verified": true,
+        "metrics": {
+          "observed": 6,
+          "overwritten": 5,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 14.994959000000563,
+        "modelMs": 4.8543670000008206,
+        "verified": true,
+        "metrics": {
+          "observed": 4,
+          "overwritten": 2,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 7.091989000000467,
+        "modelMs": 6.048289000000295,
+        "verified": true,
+        "metrics": {
+          "observed": 6,
+          "overwritten": 4,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 4.438245999999708,
+        "modelMs": 3.8600470000001224,
+        "verified": true,
+        "metrics": {
+          "observed": 4,
+          "overwritten": 2,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 6.002357999999731,
+        "modelMs": 5.362935000001016,
+        "verified": true,
+        "metrics": {
+          "observed": 6,
+          "overwritten": 5,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 4.119142000001375,
+        "modelMs": 2.9958070000011503,
+        "verified": true,
+        "metrics": {
+          "observed": 3,
+          "overwritten": 2,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 6.2481449999995675,
+        "modelMs": 4.190781999999672,
+        "verified": true,
+        "metrics": {
+          "observed": 6,
+          "overwritten": 5,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 4.343229999998584,
+        "modelMs": 3.59289600000011,
+        "verified": true,
+        "metrics": {
+          "observed": 5,
+          "overwritten": 4,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 5.482593999999153,
+        "modelMs": 3.1262320000005275,
+        "verified": true,
+        "metrics": {
+          "observed": 6,
+          "overwritten": 5,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 4.435154999999213,
+        "modelMs": 3.6600149999994755,
+        "verified": true,
+        "metrics": {
+          "observed": 4,
+          "overwritten": 2,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 4.4668409999994765,
+        "modelMs": 3.140203000000838,
+        "verified": true,
+        "metrics": {
+          "observed": 5,
+          "overwritten": 4,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      }
+    ],
+    "stress": [
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 504.6881539999995,
+        "modelMs": 3.0475100000003295,
+        "verified": true,
+        "metrics": {
+          "observed": 21,
+          "overwritten": 19,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 505.4201600000015,
+        "modelMs": 3.922289999998611,
+        "verified": true,
+        "metrics": {
+          "observed": 19,
+          "overwritten": 17,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 506.2444080000005,
+        "modelMs": 3.550216999999975,
+        "verified": true,
+        "metrics": {
+          "observed": 20,
+          "overwritten": 18,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "red",
+        "revision": 1,
+        "status": "committed",
+        "latencyMs": 505.39277799999945,
+        "modelMs": 3.800952999999936,
+        "verified": true,
+        "metrics": {
+          "observed": 19,
+          "overwritten": 17,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "green",
+        "revision": 2,
+        "status": "committed",
+        "latencyMs": 508.5810299999994,
+        "modelMs": 6.916264999999839,
+        "verified": true,
+        "metrics": {
+          "observed": 19,
+          "overwritten": 17,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      },
+      {
+        "generation": 1,
+        "target": "blue",
+        "revision": 3,
+        "status": "committed",
+        "latencyMs": 511.2567510000008,
+        "modelMs": 9.91211100000146,
+        "verified": true,
+        "metrics": {
+          "observed": 21,
+          "overwritten": 19,
+          "inferences": 1,
+          "committed": 1,
+          "rejected": 0,
+          "cancelled": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "environment": {
+    "platform": "linux",
+    "arch": "x64",
+    "release": "6.18.64",
+    "node": "v24.24.0",
+    "canvas": "0.1.100",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "logical_cpus": 9
+  },
+  "fixture": "Real 480x180 RGBA canvas pixels rendered by @napi-rs/canvas in Node; same shared scene, runtime and worker classifier code as browser demo. In-app counter only.",
+  "semantics": "Final typed instruction accepted to verified commit event; includes worker messaging, gate and verification; excludes speech, native screen/OS, network, and worker initialization.",
+  "capture_period_ms": 33,
+  "artificial_model_delay_ms": 0,
+  "warmup": "3 excluded trials per mode. Worker ready before each command; classifier is fresh per trial. Alternating mode order; identical layout and target.",
+  "cold": {
+    "trials": 30,
+    "verified_commits": 30,
+    "failed": 0,
+    "p50_ms": 38.595,
+    "p95_ms": 42.504,
+    "p50_classifier_ms": 3.244,
+    "p95_classifier_ms": 6.358,
+    "frames_observed": 30,
+    "frames_overwritten": 0
+  },
+  "warm": {
+    "trials": 30,
+    "verified_commits": 30,
+    "failed": 0,
+    "p50_ms": 5.342,
+    "p95_ms": 10.393,
+    "p50_classifier_ms": 3.838,
+    "p95_classifier_ms": 7.126,
+    "frames_observed": 154,
+    "frames_overwritten": 116
+  },
+  "stress_500ms": {
+    "trials": 6,
+    "verified_commits": 6,
+    "failed": 0,
+    "p50_ms": 505.832,
+    "p95_ms": 511.257,
+    "p50_classifier_ms": 3.862,
+    "p95_classifier_ms": 9.912,
+    "frames_observed": 119,
+    "frames_overwritten": 107
+  }
+}

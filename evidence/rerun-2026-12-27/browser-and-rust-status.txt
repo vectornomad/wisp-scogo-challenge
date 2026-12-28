@@ -1,0 +1,1 @@
+Browser integration: Chromium launch failed before tests (installed wrapper did not have its executable). Official headless browser installation returned HTTP 403. No browser assertion executed. Rust: Cargo/rustc unavailable; no compilation/tests executed.

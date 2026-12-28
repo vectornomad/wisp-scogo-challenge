@@ -1,0 +1,34 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> wisp-controlled-agent-lab@0.1.0 test
+> node --test node-tests.mjs
+
+✔ actual pixel classifier locates all targets in rearranged canvas (40.387242ms)
+✔ finite grammar rejects unsupported actions (0.378964ms)
+✔ three verified counter actions commit once each (393.779108ms)
+✔ new visual layout is used after move (119.695957ms)
+✔ hidden red is rejected (188.982383ms)
+✔ invalid phrase has no side effect (89.321638ms)
+✔ revision change cancels old inference (624.773688ms)
+✔ new intent supersedes older generation (446.5632ms)
+✔ stop cancels in flight and disallows new instructions (382.556843ms)
+✔ slow inference overwrites frames, not a frame queue (465.496137ms)
+✔ forged location rejected at commit (4.032838ms)
+✔ final gate rejects moved UI even without observation tick (7.355302ms)
+✔ expired response rejected (186.732407ms)
+✔ interruption invalidates without dispatching partial speech (323.760359ms)
+✔ timeout cancels worker and does not retry (326.094431ms)
+✔ duplicate worker reply cannot trigger another action (89.973257ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4399.740021
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

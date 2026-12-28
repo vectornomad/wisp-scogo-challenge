@@ -1,0 +1,11 @@
+December 23, 2026 validation
+- M0 Python tests and simulated benchmark rerun; logs and raw data included.
+- Node 24.24.0 + @napi-rs/canvas 0.1.100: 16 shared-code tests passed. Raw
+  measured results and summary included.
+- Browser Playwright attempt: test setup failed before any tests executed.
+  Chromium wrapper reported its actual executable missing (exit code 127).
+  No browser integration test pass or UI smoke test is claimed.
+- Cargo and rustc commands returned "command not found"; no Rust test or
+  native macOS build was executed.
+- Browser speech API, mic permissions and actual audio service were not tested.
+- No credentials, screenshots, cloud AI calls or actual desktop actions used.

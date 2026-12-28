@@ -1,0 +1,16 @@
+test_changed_ui_during_inference (test_engine.AsyncTests.test_changed_ui_during_inference) ... ok
+test_instruction_replacement_during_inference (test_engine.AsyncTests.test_instruction_replacement_during_inference) ... ok
+test_atomic_duplicate_gate (test_engine.GateTests.test_atomic_duplicate_gate) ... ok
+test_expiry (test_engine.GateTests.test_expiry) ... ok
+test_latest_only (test_engine.GateTests.test_latest_only) ... ok
+test_new_frame_same_revision (test_engine.GateTests.test_new_frame_same_revision) ... ok
+test_regression_frame_id (test_engine.GateTests.test_regression_frame_id) ... ok
+test_stale_ui (test_engine.GateTests.test_stale_ui) ... ok
+test_stop (test_engine.GateTests.test_stop) ... ok
+test_superseded (test_engine.GateTests.test_superseded) ... ok
+test_wrong_target (test_engine.GateTests.test_wrong_target) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.283s
+
+OK

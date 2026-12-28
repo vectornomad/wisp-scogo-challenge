@@ -1,0 +1,13 @@
+{
+  "name": "wisp-controlled-agent-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test node-tests.mjs",
+    "benchmark": "node benchmark.mjs ../../evidence/pixel-benchmark.json"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}
